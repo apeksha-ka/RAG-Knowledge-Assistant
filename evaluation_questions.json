@@ -1,0 +1,30 @@
+[
+  {
+    "question": "What is machine learning?",
+    "expected_source": "RAG_Machine_Learning_Test_Document.pdf"
+  },
+  {
+    "question": "What is supervised learning?",
+    "expected_source": "RAG_Machine_Learning_Test_Document.pdf"
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "expected_source": "RAG_Machine_Learning_Test_Document.pdf"
+  },
+  {
+    "question": "What is deep learning?",
+    "expected_source": "RAG_Machine_Learning_Test_Document.pdf"
+  },
+  {
+    "question": "What are embeddings?",
+    "expected_source": "RAG_Machine_Learning_Test_Document.pdf"
+  },
+  {
+    "question": "What is RAG?",
+    "expected_source": "RAG_Machine_Learning_Test_Document.pdf"
+  },
+  {
+    "question": "What is semantic search?",
+    "expected_source": "RAG_Machine_Learning_Test_Document.pdf"
+  }
+]

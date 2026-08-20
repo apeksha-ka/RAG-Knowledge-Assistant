@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  background: #f7f8fb;
+  color: #111827;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+header,
+section {
+  margin-bottom: 24px;
+}
+
+h1,
+h2,
+h3 {
+  margin-bottom: 8px;
+}
+
+section {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 20px;
+}
+
+input,
+textarea,
+select,
+button {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font: inherit;
+  padding: 10px 12px;
+}
+
+textarea {
+  display: block;
+  min-height: 120px;
+  resize: vertical;
+  width: 100%;
+}
+
+button {
+  background: #111827;
+  color: white;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.metrics {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.metrics div {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.metrics strong,
+.metrics span {
+  display: block;
+}
+
+.status {
+  color: #2563eb;
+}
+
+pre {
+  background: #111827;
+  border-radius: 8px;
+  color: white;
+  overflow-x: auto;
+  padding: 12px;
+  white-space: pre-wrap;
+}
